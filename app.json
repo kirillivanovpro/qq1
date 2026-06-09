@@ -1,0 +1,64 @@
+{
+  "expo": {
+    "name": "QQ Agent",
+    "slug": "qq-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "cover",
+      "backgroundColor": "#080E1A"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.qq.agent",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "QQ needs your location to show QR points nearby and verify placements.",
+        "NSCameraUsageDescription": "QQ needs camera access to scan QR codes and take placement photos."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#080E1A"
+      },
+      "package": "com.qq.agent",
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "QQ needs your location to show QR points nearby and verify placements."
+        }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "QQ needs camera access to scan QR codes and take placement photos."
+        }
+      ]
+    ],
+    "scheme": "qq-agent",
+    "extra": {
+      "router": {
+        "origin": false
+      }
+    }
+  }
+}
